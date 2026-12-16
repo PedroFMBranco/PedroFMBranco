@@ -7,6 +7,13 @@ CTO and Head of R&D at [Weezie](https://weezie.io) in Porto, where we build GIS 
 
 Most of my work lives in private company repos. What's public:
 
+**Maps you can play with**
+
+| Project | What it does |
+|---|---|
+| [ridgelines](https://github.com/PedroFMBranco/ridgelines) | Turns any place on Earth into a line poster, drawn from real terrain in the browser. JavaScript · [open it](https://ridgelines.coldlabs.app) |
+| [house-numbers](https://github.com/PedroFMBranco/house-numbers) | Lights up the addresses of 13 cities from the lowest house number to the highest, so you can see how each one counts. JavaScript · [open it](https://house-numbers.coldlabs.app) |
+
 **Agent tooling**
 
 | Project | What it does |
